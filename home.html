@@ -223,8 +223,68 @@
       </div>
     </section>
 
+    <!-- add money section -->
+    <section id="add-money" class="w-11/12 mx-auto py-6 space-y-4">
+      <div class="section-heading">
+        <h2 class="font-semibold text-[1.125rem] text-neutral/90">Add Money</h2>
+      </div>
+      <div
+        class="add-money-form flex flex-col max-w-[402px] mx-auto bg-base-100 rounded-3xl p-8"
+      >
+        <label for="select-bank" class="font-medium mb-3 text-neutral/70"
+          >Select A Bank</label
+        >
+        <select
+          name="select-bank"
+          id="select-bank"
+          class="select rounded-full h-full py-4 px-6 mb-4 bg-base-200 border-none outline-none text-[1rem] font-light text-neutral/90"
+        >
+          <option disabled selected>Select Bank</option>
+          <option>Islami Bank Bangladesh PLC</option>
+          <option>The City Bank PLC</option>
+          <option>Sonali Bank PLC</option>
+        </select>
+        <label for="agent-number" class="font-medium mb-3 text-neutral/70"
+          >Bank Account Number</label
+        >
+        <input
+          id="bank-account-number"
+          type="number"
+          class="rounded-full py-4 px-6 mb-4 bg-base-200 border-none placeholder:font-light outline-none"
+          placeholder="Enter Account Number"
+          value="01234567890"
+        />
+        <label for="add-money-amount" class="font-medium mb-3 text-neutral/70"
+          >Amount</label
+        >
+        <input
+          id="add-money-amount"
+          type="number"
+          class="rounded-full py-4 px-6 mb-4 bg-base-200 border-none placeholder:font-light outline-none"
+          placeholder="Enter Amount To Add"
+        />
+        <label for="add-money-pin" class="font-medium mb-3 text-neutral/70"
+          >4 Digit PIN</label
+        >
+        <input
+          id="add-money-pin"
+          type="number"
+          class="rounded-full py-4 px-6 mb-4 bg-base-200 border-none placeholder:font-light outline-none"
+          placeholder="••••"
+          minlength="4"
+          maxlength="4"
+        />
+        <button
+          id="add-money-btn"
+          class="btn btn-primary btn-xl rounded-full text-[1.25rem] text-base-100"
+        >
+          Add Money
+        </button>
+      </div>
+    </section>
+
     <!-- cash-out section -->
-    <section id="cash-out" class="w-11/12 mx-auto py-6 space-y-4">
+    <section id="cash-out" class="w-11/12 mx-auto py-6 space-y-4 hidden">
       <div class="section-heading">
         <h2 class="font-semibold text-[1.125rem] text-neutral/90">Cash Out</h2>
       </div>
@@ -273,6 +333,7 @@
     </section>
 
     <script src="./scripts/machine.js"></script>
+    <script src="./scripts/add-money.js"></script>
     <script src="./scripts/cash-out.js"></script>
   </body>
 </html>

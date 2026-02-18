@@ -16,25 +16,25 @@ document.getElementById("cash-out-btn").addEventListener("click", function () {
   }
 
   // 3: get the current balance, validate and convert to number
-  const currentBalance = getBalance();
+  const balance = getBalance();
 
   // 4: calculate new balance
-  const newBalance = currentBalance - cashOutAmount;
+  const newBalance = balance - cashOutAmount;
 
-  if (cashOutAmount > currentBalance) {
+  if (cashOutAmount > balance) {
     alert("Insufficient Balance");
     return;
   }
 
   // 5: get the PIN and verify
-  const cashOutPin = getValueById("cash-out-pin");
+  const pin = getValueById("cash-out-pin");
 
-  if (cashOutPin == "1234") {
+  if (pin == "1234") {
     // 5.1: if true :: show an alert and update balance
     alert("Cash Out Successful!");
     setBalance(newBalance);
   } else {
-    // 5.3; if false :: show an alert and return
+    // 5.2; if false :: show an alert and return
     alert("Invalid PIN");
     return;
   }
